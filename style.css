@@ -1,0 +1,380 @@
+body{
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+}
+.name:hover{
+    color: #1B138E;
+}
+#home:hover{
+    color: #1B138E;
+}
+
+li:hover{
+    color: #1B138E;
+}
+#span{
+    color: #1B138E;
+    position: relative;
+    bottom: -60px;
+    left: -350px;
+    text-shadow: 3px 3px 10px #1B138E;
+    font-size: 50px;
+}
+#span:hover{
+    color: aliceblue;
+    
+}
+#img{
+    width: 260px;
+    height: 400px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px #1B138E;
+    position: relative;
+    left: -400px;
+    bottom: -50px;
+    transition: all;
+}
+#img:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.hi{
+position: relative;
+  top: -210px;
+  right: -150px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+   text-shadow: 10px 5px 5px #1B138E;
+   font-size: 50px;
+}
+.para{
+    position: relative;
+    top: -150px;
+    right: -180px;
+}
+.btn{
+    cursor: pointer;
+    background-color: transparent;
+    border: white 2px solid;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #1B138E;
+    position: relative;
+    top: -100px;
+}
+.btn:hover{
+    color:#1B138E ;
+}
+.cvbtn{
+ background-color: transparent;
+    border: #1B138E 2px solid;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #1B138E;
+    position: relative;
+    top: -100px;
+}
+.cvbtn:hover{
+    color:#1B138E;
+}
+.aboutme{
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    color: #1B138E;
+    position: relative;
+    top: -30px;
+     text-shadow: 5px 5px 5px #1B138E;
+}
+.aboutme:hover{
+    color: #fff;
+}
+.code{
+    cursor: pointer;
+    box-shadow: 10px 10px 20px  #1B138E ;
+    border-radius: 10px;
+    width: 300px;
+    transition: all;
+    position: relative;
+    top: -100px;
+    /* filter: grayscale(); */
+}
+.code:hover{
+    transform: scale(1.1);
+    /* filter: none; */
+}
+.web{
+    position: relative;
+    top: -120px;
+    left:-30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+.webtwo{
+position: relative;
+top: -130px;
+left: -30px;
+}
+.paratwo{
+  position: relative;
+top: -110px;
+left: -30px;  
+}
+.project{
+    background-color: transparent;
+    border: #1B138E 2px solid;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #1B138E;
+    position: relative;
+    right: -50px;
+
+}
+.project:hover{
+    color: #1B138E;
+}
+.skill{
+    position: relative;
+    top: -50px;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    color: #1B138E;
+     text-shadow: 5px 5px 5px #1B138E;
+}
+.skill:hover{
+color: white;
+}
+.skillone{
+    position: relative;
+    top: -30px;
+}
+.one{
+    box-shadow: 10px 10px 30px #1B138E;
+    transition: all;
+}
+.one:hover{
+    transform:  scale(1.1);
+    cursor: pointer;
+}
+.two{
+     box-shadow: 10px 10px 30px #1B138E;
+     transition: all;
+}
+.two:hover{
+transform: scale(1.1);
+cursor: pointer;
+}
+.three{
+box-shadow: 10px 10px 30px #1B138E;
+ transition: all;
+}
+.three:hover{
+transform: scale(1.1);
+cursor: pointer;
+}
+.four{
+    box-shadow: 10px 10px 30px #1B138E;
+    transition: all;
+}
+.four:hover{
+transform: scale(1.1);
+cursor: pointer;
+}
+.five{
+    box-shadow: 10px 10px 30px #1B138E;
+    transition: all;
+}
+.five:hover{
+transform: scale(1.1);
+cursor: pointer;
+}
+.six{
+    box-shadow: 10px 10px 30px #1B138E;
+    transition: all;
+}
+.six:hover{
+transform: scale(1.1);
+cursor: pointer;
+}
+/* .button{
+    background-color: transparent;
+    border: #1B138E 2px solid;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #1B138E;
+}
+.button:hover{
+    color: #fff; */
+.education{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    color: #1B138E;
+     text-shadow: 5px 5px 5px #1B138E;
+}
+.education:hover{
+    color: aliceblue;
+
+}
+.process{
+      color: #1B138E;
+}
+.scr{
+    border: 1px solid #1B138E;
+    box-shadow: 0px 0px 30px #1B138E;
+    border-radius: 10px;
+    transition: all;
+}
+.scr:hover{
+    transform: scale(1.1);
+}
+.art{
+    color: #1B138E;
+}
+.college{
+    border: 1px solid #1B138E;
+    box-shadow: 0px 0px 30px #1B138E;
+    border-radius: 10px;
+    transition: all;
+}
+.college:hover{
+ transform: scale(1.1);
+}
+.explore{
+ background-color: transparent;
+    border: #1B138E 2px solid;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #1B138E;
+    position: relative;
+    left: -100px;
+    bottom: -60px;
+}
+.explore:hover{
+    color: #1B138E;
+}
+.contact{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    color: #1B138E;
+    position: relative;
+    top: -30px;
+    text-shadow: 5px 5px 5px #1B138E;
+}
+.contact:hover{
+color: #fff;
+}
+.contactone{
+    position: relative;
+    top: -30px;
+}
+form{
+    position: relative;
+    top: -10px;
+}
+/* .last{
+  background-color: transparent;
+    border: #1B138E 2px solid;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0px 0px 30px #1B138E;   
+}
+.last:hover{
+     color: #1B138E;
+}   */
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+.send{
+    background-color: transparent;
+    font-weight: bold;
+      border: #1B138E 2px solid;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px #1B138E; 
+    position: relative;
+    bottom: -15px;
+}
+.send:hover{
+    color: #1B138E;
+}
